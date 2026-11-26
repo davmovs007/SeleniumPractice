@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/SeleniumPractice.iml" filepath="$PROJECT_DIR$/.idea/SeleniumPractice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/selenium practice/selenium_practice.iml" filepath="$PROJECT_DIR$/selenium practice/selenium_practice.iml" />
     </modules>
   </component>
 </project>
